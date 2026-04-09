@@ -125,7 +125,7 @@ export default function PrivacyPage() {
               If you have any questions, contact:
             </p>
             <p className="mt-4 text-base leading-8 text-slate-300">
-              support@monetix.app
+              monetixphoto@outlook.com
             </p>
           </section>
         </div>
