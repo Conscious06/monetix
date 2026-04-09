@@ -115,7 +115,7 @@ export default function TermsPage() {
               For questions:
             </p>
             <p className="mt-4 text-base leading-8 text-slate-300">
-              support@monetix.app
+              monetixphoto@outlook.com
             </p>
           </section>
         </div>
